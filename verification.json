@@ -1,0 +1,60 @@
+{
+  "utc": "2026-12-14T04:29:35.543811+00:00",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean_exe_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "modules": 342,
+  "mode": "Direct lean --trust=0. Rechecked source and cached object digests for the dependency closure. Compiled the isolated entry point(s) and a separate importing audit.",
+  "checks": {
+    "lean/Results.lean": {
+      "sha256": "b7382fcc329623ad2b68a4892335607a50373ced37b36b7df842d00dd25fa427",
+      "exit": 0
+    },
+    "Audit.lean": {
+      "sha256": "78c6af3ced2649e9897d05e14d505f50b52a93d44544171e6a05aae4691f4271",
+      "exit": 0
+    }
+  },
+  "axioms": {
+    "AllScalesEPSElliott.Community.proved_mod_five_theta_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AllScalesEPSElliott.Community.proved_coleman_vk_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AllScalesEPSElliott.Community.proved_mrt_short_exp_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AllScalesEPSElliott.Community.proved_oai007_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ElliottItem4.moving_shift_joint_erdos_kac_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ElliottItem4.moving_shift_joint_erdos_kac_relative_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TwoPoint.RecheckItem4.expanded_moving_shift_joint_erdos_kac_relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}
